@@ -55,7 +55,8 @@
         {
           "type": "git",
           "url": "https://github.com/DanBloomberg/leptonica.git",
-          "tag": "1.86.0"
+          "tag": "1.86.0",
+          "commit": "dbb48b0fd0e10e943ecd9bab7439701842894733"
         }
       ]
     },
@@ -85,7 +86,8 @@
         {
           "type": "git",
           "url": "https://github.com/tesseract-ocr/tesseract.git",
-          "tag": "5.5.1"
+          "tag": "5.5.1",
+          "commit": "3b7c70e34dea179549ed3e995872e2e019eb8477"
         }
       ]
     },
